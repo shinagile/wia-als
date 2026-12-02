@@ -49,8 +49,11 @@
           <div><dt>Day 1</dt><dd>キーノート + 3 トラック</dd></div>
           <div><dt>Day 2</dt><dd>オープンスペース</dd></div>
         </dl>
-        <!-- チケットは ALS / WIA 共通(pretix)。TODO: 開催趣意書URL -->
-        <a class="btn" href="https://pretix.eu/shinagile/wiatokyo27/" target="_blank" rel="noopener">チケットを申し込む</a>
+        <!-- チケットは ALS / WIA 共通(pretix) -->
+        <div class="hero-actions">
+          <a class="btn" href="https://pretix.eu/shinagile/wiatokyo27/" target="_blank" rel="noopener">チケットを申し込む</a>
+          <a class="btn ghost" href="https://docs.google.com/presentation/d/1EOXyw22G5l3hVp0mNFivnGLgo9YvN7LLmLG2_sACaak/edit?usp=sharing" target="_blank" rel="noopener">開催趣意書を見る</a>
+        </div>
       </div>
     </section>
 
@@ -95,11 +98,25 @@
           <h2>キーノート</h2>
         </div>
         <p class="center">3 つのキーノートセッションを通じて、明日からの一歩を後押しする学びと勇気を見つけてください。</p>
-        <!-- TODO: キーノート登壇者が決まったら差し替え -->
-        <div class="cards">
-          <div class="card"><h3>Opening Keynote · Women in Agile</h3><p>Coming soon</p></div>
+        <div class="speakers">
+          <article>
+            <img src="/images/wia2027-miyamori.jpg" alt="宮森 千嘉子" loading="lazy" style="object-position:center 15%">
+            <p class="speaker-role">Opening Keynote · Women in Agile</p>
+            <h3 class="speaker-name">宮森 千嘉子</h3>
+            <p class="speaker-org">Ideal Leaders Chief Culture Officer<br>一般社団法人CQラボ 主宰</p>
+            <p class="bio">「文化と組織とひと」をつなぐファシリテーター、リーダーシップ＆チームコーチ。異文化適応力（CQ）を軸に、企業・自治体・プロフェッショナルを支援する。サントリー広報部を経て、HP・GEの日本法人でコミュニケーションとパブリック・アフェアーズを統括。共著『経営戦略としての異文化適応力』（日本能率協会マネジメントセンター）。</p>
+          </article>
+          <article>
+            <img src="/images/wia2027-osamura.jpg" alt="長村 禎庸" loading="lazy">
+            <p class="speaker-role">Closing Keynote</p>
+            <h3 class="speaker-name">長村 禎庸</h3>
+            <p class="speaker-org">株式会社EVeM 代表取締役CEO</p>
+            <p class="bio">2006年大阪大学卒。リクルート、DeNA、ハウテレビジョンを経てベンチャーマネージャー育成トレーニングを行うEVeM設立。 DeNAでは広告事業部長、株式会社AMoAd取締役、株式会社ぺロリ社長室長兼人事部長などを担当。</p>
+          </article>
+        </div>
+        <!-- TODO: ALS キーノート登壇者が決まったら差し替え -->
+        <div class="cards" style="margin-top:40px">
           <div class="card"><h3>Agile Leadership Summit Keynote</h3><p>Coming soon</p></div>
-          <div class="card"><h3>Closing Keynote</h3><p>Coming soon</p></div>
         </div>
       </div>
     </section>
@@ -130,16 +147,26 @@
           <div class="card"><h3>Training</h3><p>アジャイルやスクラムを学びたい方向けのトレーニングを実施しています。IT / non-IT に関わらず、受講した方々がチーム・組織改善をリードするきっかけを創ります。</p></div>
         </div>
         <p class="sub-label">Organizers</p>
-        <ul class="people">
-          <li>知花 里香<span>Satoka Chibana</span></li>
-          <li>川口 恭伸<span>Yasunobu Kawaguchi</span></li>
-          <li>越智 由美子<span>Yumiko Ochi</span></li>
-          <li>小山 佳織<span>Kaori Koyama</span></li>
-          <li>板谷 美玲<span>Mirei Itaya</span></li>
-          <li>西内 慶子<span>Yoshiko Nishiuchi</span></li>
-          <li>光川 瑠香<span>Ruka Mitsukawa</span></li>
-          <li>盛林 綾華<span>Ayaka Moribayashi</span></li>
-        </ul>
+        <div class="org-groups">
+          <div>
+            <p class="org-group">Women in Agile Tokyo 実行委員会</p>
+            <ul class="people">
+            <li>知花 里香</li>
+            <li>川口 恭伸</li>
+            <li>板谷 美玲</li>
+            </ul>
+          </div>
+          <div>
+            <p class="org-group">品川アジャイル</p>
+            <ul class="people">
+            <li>田上 亮</li>
+            <li>原田 巌</li>
+            <li>大金 慧</li>
+            <li>川口 恭伸</li>
+            <li>徳冨 優一</li>
+            </ul>
+          </div>
+        </div>
         <p class="center" style="margin-top:40px"><a class="btn ghost" href="https://www.wiajapan.org/">Women in Agile Japan 公式サイト</a></p>
       </div>
     </section>
@@ -150,9 +177,10 @@
           <p class="section-label">Contact Us</p>
           <h2>お問い合わせ</h2>
         </div>
-        <p>ご質問・スポンサーのご相談などは、以下のフォームからお送りください。スポンサー募集中です。</p>
-        <!-- TODO: Google フォーム / Tally などの URL に差し替え -->
-        <a class="btn ghost" href="#">お問い合わせフォーム</a>
+        <p>ご質問・スポンサーのご相談などは、以下のボタンからメールでお送りください。スポンサー募集中です。</p>
+        <p>開催の背景やスポンサープランは<a href="https://docs.google.com/presentation/d/1EOXyw22G5l3hVp0mNFivnGLgo9YvN7LLmLG2_sACaak/edit?usp=sharing" target="_blank" rel="noopener">開催趣意書</a>をご覧ください。</p>
+        <!-- アドレスは収集対策のため分割して書き、/nav.js で組み立てる -->
+        <p><a class="btn ghost" data-mail-u="aj-eliga-ni-nemow" data-mail-d="moc.spuorgelgoog" data-mail-subject="Women in Agile Tokyo 2027 について">メールで問い合わせる</a></p>
       </div>
     </section>
   </main>
