@@ -6,7 +6,7 @@
 import os
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', 'site', 'wia')
-ALS = 'https://als-2027-b95.pages.dev/'
+ALS = 'https://www.agileleadershipsummit.org/'
 FONTS = 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@600;800&family=Raleway:wght@300;400;500;600&display=swap'
 PAST = [
     ('/2026/', 'Women in Agile Tokyo 2026', '2026.02.03–04'),

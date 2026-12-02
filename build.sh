@@ -8,8 +8,8 @@
 set -eu
 cd "$(dirname "$0")"
 
-DEFAULT_ALS_URL="https://als-2027-b95.pages.dev/"
-DEFAULT_WIA_URL="https://wia-2027.pages.dev/"
+DEFAULT_ALS_URL="https://www.agileleadershipsummit.org/"
+DEFAULT_WIA_URL="https://www.wiajapan.org/"
 ALS_URL="${ALS_URL:-$DEFAULT_ALS_URL}"
 WIA_URL="${WIA_URL:-$DEFAULT_WIA_URL}"
 

@@ -29,7 +29,7 @@ npx wrangler pages deploy dist/als --project-name als-2027 --branch main
 npx wrangler pages deploy dist/wia --project-name wia-2027 --branch main
 ```
 
-公開先: `https://als-2027-b95.pages.dev` / `https://wia-2027.pages.dev`
+公開先: `https://www.agileleadershipsummit.org`(Pages: als-2027) / `https://www.wiajapan.org`(Pages: wia-2027)
 
 ## 独自ドメイン
 
