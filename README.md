@@ -11,6 +11,12 @@ WIA の過去イベントページは `python3 tools/gen_wia_past.py` で生成�
 相手サイトへのリンクは `build.sh` の既定 URL で書いてあり、`ALS_URL` / `WIA_URL` を指定するとビルド時に置き換わる。
 `reference/` は Wix から保存した参照用ファイルで、公開も Git 管理もしない(`.gitignore` 済み)。
 
+## スポンサーロゴの追加
+
+1. ロゴ画像を `site/shared/images/logos/` に置く(両サイトとも `/images/logos/` で参照できる)
+2. `site/wia/index.html` と `site/als/index.html` の両方で、`id="sponsors"` の `<ul class="logos sponsors">` に `<li>` を足す(リンク先はスポンサーに確認する)
+3. `./build.sh` のあと、WIA と ALS の両方をデプロイする
+
 ## ローカル確認
 
 ```sh
@@ -30,6 +36,15 @@ npx wrangler pages deploy dist/wia --project-name wia-2027 --branch main
 ```
 
 公開先: `https://www.agileleadershipsummit.org`(Pages: als-2027) / `https://www.wiajapan.org`(Pages: wia-2027)
+
+### `wrangler login` 済みなのに「Not logged in」と出るとき
+
+ホームフォルダーに `package.json` があると、wrangler がホームを作業フォルダーとみなして `~/.wrangler` を作り、そちらを認証情報の置き場所として優先することがある(wrangler 4.175.0 / Windows で確認)。
+
+1. `~/.wrangler` の中身を確認し、`config/` がなければ(ログとキャッシュだけなら)別の場所へ退避する
+2. このリポジトリの直下に `{"private":true}` とだけ書いた `package.json` を一時的に置いてデプロイする(コミットはしない)
+
+ALS の Pages のアドレスは `als-2027-b95.pages.dev`。`als-2027.pages.dev` はこのプロジェクトのものではない。
 
 ## 独自ドメイン
 
